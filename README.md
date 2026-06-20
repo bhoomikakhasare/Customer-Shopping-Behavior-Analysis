@@ -1,7 +1,7 @@
 # Customer-Shopping-Behavior-Analysis
 # 📊 Data Analytics Project
 
-1. Overview
+## 1. Overview
 
 This project demonstrates an end-to-end Data Analytics workflow, starting from raw data processing to interactive business insights. The project includes data loading, exploratory data analysis (EDA), data cleaning, SQL analysis, dashboard creation, and reporting using industry-standard tools.
 
@@ -9,7 +9,7 @@ The objective is to transform raw data into meaningful insights that support dat
 
 ---
 
-2. Dataset
+## 2. Dataset
 
 The dataset contains customer/business data used for analysis. It includes multiple attributes such as demographics, purchasing behavior, transactions, and other relevant features.
 
@@ -19,8 +19,8 @@ The dataset contains customer/business data used for analysis. It includes multi
 * Missing values and duplicate records
 * Numerical and categorical variables
 * Suitable for SQL analysis and business intelligence
-
-3.Tools & Technologies
+---
+## 3.Tools & Technologies
 
 * **Python**
 
@@ -48,8 +48,9 @@ The dataset contains customer/business data used for analysis. It includes multi
 * **Microsoft Excel**
 
   * Initial data inspection (optional)
+---
 
-4. Project Workflow
+## 4. Project Workflow
 
 ### 1. Data Loading
 
@@ -118,8 +119,9 @@ Created a professional project presentation using Gamma, highlighting:
 * Dashboard
 * Insights
 * Conclusions
+---
 
-6. Dashboard
+## 5. Dashboard
 
 The Power BI dashboard provides interactive visualizations to help understand business performance through:
 
@@ -129,8 +131,8 @@ The Power BI dashboard provides interactive visualizations to help understand bu
 * Category Performance
 * KPI Metrics
 * Filters for dynamic exploration
-
-7.Results
+---
+## 6.Results
 
 The project successfully:
 
@@ -140,10 +142,8 @@ The project successfully:
 * Built an interactive Power BI dashboard
 * Generated actionable insights
 * Created a comprehensive report and presentation
-
-
-
-8. Project Structure
+---
+## 7. Project Structure
 
 ```
 Data-Analytics-Project/
@@ -172,8 +172,8 @@ Data-Analytics-Project/
 │
 └── README.md
 ```
-
-9. How to Run
+---
+## 8. How to Run
 
 ### 1. Clone the Repository
 
@@ -213,7 +213,8 @@ Open the `.pbix` file in **Power BI Desktop** to explore the interactive dashboa
 
 Open the PDF report and Gamma presentation to review the complete project findings.
 
-10.Key Skills Demonstrated
+---
+## 9.Key Skills Demonstrated
 
 * Data Cleaning
 * Exploratory Data Analysis (EDA)
@@ -224,8 +225,8 @@ Open the PDF report and Gamma presentation to review the complete project findin
 * Data Storytelling
 * Report Writing
 * Presentation Design
-
-11. Future Improvements
+---
+## 10. Future Improvements
 
 * Automate the ETL pipeline
 * Integrate live database connections
